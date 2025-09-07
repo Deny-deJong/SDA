@@ -41,36 +41,11 @@
 
 <body class="terms-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="halaman/assets/img/logo.webp" alt=""> -->
-        <div class="navbar-brand d-flex align-items-center">
-            <img src="https://www.kaltimprov.go.id/images/logofavicon.png" alt="Logo PU" class="img-fluid me-2" style="height: 40px;">
-            <h1 class="sitename m-0">Portal Informasi SDA</h1>
-          </div>
-      </a>
-
-    {% include 'halaman/navbar.html' %}
-
-      {% if user.is_authenticated %}
-  {% if user.is_staff or user.is_superuser %}
-    <a class="btn-getstarted" href="{% url 'admin:index' %}">Dashboard</a>
-  {% else %}
-    <a class="btn-getstarted" href="{% url 'dashboard' %}">Dashboard</a>
-  {% endif %}
-{% else %}
-  <a class="btn-getstarted" href="{% url 'akun_login' %}">LOGIN</a>
-{% endif %}
-
-    </div>
-  </header>
+  {% include 'halaman/navbar.html' %}
 
   <main class="main">
 
-    <!-- Page Title -->
+    <!-- Page Title -->         
     <div class="page-title">
       <div class="breadcrumbs">
         <nav aria-label="breadcrumb">
@@ -84,6 +59,7 @@
 
       <div class="title-wrapper text-center" data-aos="zoom-in">
   <h1 class="page-heading">TKPSDA</h1>
+  <img src="{% static 'halaman/assets/img/sidang pleno tkpsda.jpg' %}" alt="Sidang Pleno TKPSDA" class="img-fluid mb-3">
 </div>
 
 <!-- End Page Title -->
@@ -105,9 +81,7 @@
     <h1 class="fw-bold border-bottom pb-2">Tugas</h1>
     </div>
         <p data-aos="fade-right">{{ data_tkpsda.tugas|safe }}</p>
-        <div class="alert alert-info mt-2" role="alert" data-aos="fade-right">
-          <i class="bi bi-info-circle"></i>
-          <strong><em>Visi dan misi ini menjadi acuan dalam perumusan kebijakan serta pelaksanaan program kerja Dinas Sumber Daya Air Kalimantan Timur</em></strong>
+
       </li>
   </div>
   <div class="mb-4" data-aos="fade-up" >
@@ -115,21 +89,9 @@
     <h1 class="fw-bold border-bottom pb-2">Fungsi</h1>
     </div>
         <p data-aos="fade-right">{{ data_tkpsda.fungsi|safe }}</p>
-        <div class="alert alert-info mt-2" role="alert" data-aos="fade-right">
-          <i class="bi bi-info-circle"></i>
-          <strong><em>Visi dan misi ini menjadi acuan dalam perumusan kebijakan serta pelaksanaan program kerja Dinas Sumber Daya Air Kalimantan Timur</em></strong>
       </li>
-  </div>
-  <div class="mb-4" data-aos="fade-up" >
-    <div style="text-align: center;">
-    <h1 class="fw-bold border-bottom pb-2">Keanggotaan</h1>
     </div>
-        <div class="content-area">
-            {{ data_tkpsda.keanggotaan|safe }}
-            </div>
-        <div class="alert alert-info mt-2" role="alert" data-aos="fade-right">
-          <i class="bi bi-info-circle"></i>
-          <strong><em>Visi dan misi ini menjadi acuan dalam perumusan kebijakan serta pelaksanaan program kerja Dinas Sumber Daya Air Kalimantan Timur</em></strong>
+
       </li>
   </div>
 </div>

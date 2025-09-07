@@ -53,4 +53,9 @@ class TKPSDA(models.Model):
     
     class Meta:
          verbose_name_plural = '1. TKPSDA'
+
+
+class DewanSDA(models.Model):
+    isi = models.TextField()
+    
    

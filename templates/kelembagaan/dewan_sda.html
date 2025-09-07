@@ -1,0 +1,129 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Dewan Sumber Daya</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="{% static 'halaman/assets/img/Logo_PU.jpg' %}" rel="icon">
+  <link href="{% static 'halaman/assets/img/apple-touch-icon.png'%}" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'halaman/assets/vendor/bootstrap/css/bootstrap.min.css'%}" rel="stylesheet">
+  <link href="{% static 'halaman/assets/vendor/bootstrap-icons/bootstrap-icons.css'%}" rel="stylesheet">
+  <link href="{% static 'halaman/assets/vendor/aos/aos.css'%}" rel="stylesheet">
+  <link href="{% static 'halaman/assets/vendor/fontawesome-free/css/all.min.css'%}" rel="stylesheet">
+  <link href="{% static 'halaman/assets/vendor/swiper/swiper-bundle.min.css'%}" rel="stylesheet">
+  <link href="{% static 'halaman/assets/vendor/glightbox/css/glightbox.min.css'%}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static 'halaman/assets/css/main.css'%}" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: MediTrust
+  * Template URL: https://bootstrapmade.com/meditrust-bootstrap-hospital-website-template/
+  * Updated: Jul 04 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="terms-page">
+
+  {% include 'halaman/navbar.html' %}
+
+  <main class="main">
+
+    <!-- Page Title -->         
+    <div class="page-title">
+      <div class="breadcrumbs">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/"><i class="bi bi-house"></i> Home</a></li>
+            <li class="breadcrumb-item"><a href="/">Kelembagaan</a></li>
+            <li class="breadcrumb-item active current">Dewan Sumber Daya Air</li>
+          </ol>
+        </nav>
+      </div>
+
+      <div class="title-wrapper text-center" data-aos="zoom-in">
+  <h1 class="page-heading">Dewan Sumber Daya Air</h1>
+  <img src="{% static 'halaman/assets/img/sidang pleno tkpsda.jpg' %}" alt="Sidang Pleno TKPSDA" class="img-fluid mb-3">
+</div>
+
+<!-- End Page Title -->
+
+    <!-- Terms Of Service Section -->
+    <section id="terms-of-service" class="terms-of-service section">
+
+      <div class="container" data-aos="fade-up">
+        <!-- Page Header -->
+        <!-- Content -->
+  <div class="mb-4" data-aos="fade-up" >
+    <div style="text-align: center;">
+    <h1 class="fw-bold border-bottom pb-2">Isi</h1>
+    </div>
+        <p data-aos="fade-right">{{ data_tkpsda.isi|safe }}</p>
+</div>
+  <div class="mb-4" data-aos="fade-up" >
+    <div style="text-align: center;">
+    <h1 class="fw-bold border-bottom pb-2">Tugas</h1>
+    </div>
+        <p data-aos="fade-right">{{ data_tkpsda.tugas|safe }}</p>
+
+      </li>
+  </div>
+  <div class="mb-4" data-aos="fade-up" >
+    <div style="text-align: center;">
+    <h1 class="fw-bold border-bottom pb-2">Fungsi</h1>
+    </div>
+        <p data-aos="fade-right">{{ data_tkpsda.fungsi|safe }}</p>
+      </li>
+    </div>
+
+      </li>
+  </div>
+</div>
+    
+      </div>
+
+    </section><!-- /Terms Of Service Section -->
+
+  </main>
+
+  <!-- footer!!! -->
+  {% include 'halaman/footer.html' %}
+  <!-- end footer -->
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'halaman/assets/vendor/bootstrap/js/bootstrap.bundle.min.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/php-email-form/validate.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/aos/aos.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/purecounter/purecounter_vanilla.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/swiper/swiper-bundle.min.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/isotope-layout/isotope.pkgd.min.js'%}"></script>
+  <script src="{% static 'halaman/assets/vendor/glightbox/js/glightbox.min.js'%}"></script>
+
+  <!-- Main JS File -->
+  <script src="{% static 'halaman/assets/js/main.js'%}"></script>
+
+</body>
+
+</html>
